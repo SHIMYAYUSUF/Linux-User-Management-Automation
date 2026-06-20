@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Linux User Management Automation
 
 ## Project Overview
@@ -30,3 +31,6 @@ A Bash scripting project that automates Linux user and group information reporti
 chmod +x user_management.sh
 
 ./user_management.sh
+=======
+# Linux-User-Management-Automation
+>>>>>>> 8e9922fcbbd51a2f2803afbe1c92a8fcdd612459
